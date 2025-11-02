@@ -4,7 +4,7 @@ import ollama
 import os
 
 router = APIRouter(prefix="/ollama", tags=["test"])
-model = "llama3.2:3b"
+model = "llama3.2:latest"
 
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://ollama:11434")
 
